@@ -1,0 +1,12 @@
+venv/
+.venv/
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+google_credentials.json
+*.log
+.DS_Store

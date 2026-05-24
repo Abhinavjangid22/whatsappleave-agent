@@ -1,4 +1,4 @@
-# LeaveFlow-AI
+# whatsappleave-agent
 
 An industry-style AI automation project that turns WhatsApp leave messages into structured leave records, policy decisions, Google Sheets updates, and automated WhatsApp replies.
 
